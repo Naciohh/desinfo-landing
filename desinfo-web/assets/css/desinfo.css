@@ -26,7 +26,7 @@ body {
   margin: 0;
   background: var(--coal);
   color: var(--paper);
-  font-family: 'Special Elite', monospace;
+  font-family: 'Space Mono', monospace;
   overflow-x: hidden;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -39,14 +39,14 @@ ol, ul { list-style: none; padding: 0; }
 section { scroll-margin-top: 0; }
 
 /* ---------- tipografías ---------- */
-/* Sistema de 3 tipografías:
+/* Sistema de 2 tipografías (más las letras de collage del logo):
    1. Anton → títulos y subtítulos (.f-shout; .f-fell, .f-fellE, .f-old y .f-black quedan como alias).
-   2. Space Mono → destacados y aclaraciones: rótulos, datos, botones, notas (.f-mono, .f-monob, .f-hand).
-   3. Special Elite → texto corrido (.f-type y body). */
+   2. Space Mono → todo lo demás: texto corrido (.f-type y body) en caja baja, y rótulos, datos,
+      botones y notas (.f-mono, .f-monob, .f-hand). */
 .f-fell, .f-fellE, .f-old, .f-black { font-family: 'Anton', sans-serif; font-weight: 400; font-style: normal; text-transform: uppercase; }
 .f-shout { font-family: 'Anton', sans-serif; text-transform: uppercase; font-weight: 400; }
 .f-mono { font-family: 'Space Mono', monospace; text-transform: uppercase; letter-spacing: .25em; font-size: 11px; }
-.f-type { font-family: 'Special Elite', monospace; }
+.f-type { font-family: 'Space Mono', monospace; letter-spacing: -.02em; word-spacing: -.22em; }
 .f-hand { font-family: 'Space Mono', monospace; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; }
 .f-monob { font-family: 'Space Mono', monospace; font-weight: 700; }
 .it { font-style: normal; }
@@ -442,7 +442,7 @@ section { scroll-margin-top: 0; }
 .f08-title { margin-top: 14px; font-size: clamp(56px, 7.4vw, 110px); line-height: .86; }
 .f08-hand { display: inline-block; margin-top: 10px; font-size: 38px; color: var(--rust); transform: rotate(-4deg); }
 .faq { border-bottom: 2px solid var(--ink); }
-.faq-q { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 18px; padding: 18px 0; background: none; border: 0; border-top: 2px solid var(--ink); cursor: pointer; text-align: left; color: var(--ink); font-family: 'Special Elite', monospace; font-size: clamp(18px, 1.7vw, 24px); }
+.faq-q { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 18px; padding: 18px 0; background: none; border: 0; border-top: 2px solid var(--ink); cursor: pointer; text-align: left; color: var(--ink); font-family: 'Space Mono', monospace; font-size: clamp(18px, 1.7vw, 24px); }
 .faq-q:hover { color: var(--rust); }
 .faq-q .n { color: var(--rust); }
 .faq-q .q { flex: 1; }
@@ -536,7 +536,7 @@ html[data-vision="tritan"] { --rust: #8E3B8A; --salmon: #FFB3D1; }
 .vision-btn:hover, .vision-btn[aria-expanded="true"] { background: var(--paper); color: var(--ink); }
 .vision-panel { order: -1; display: flex; flex-direction: column; gap: 2px; min-width: 230px; padding: 14px 16px 10px; background: var(--paper); color: var(--ink); box-shadow: 6px 6px 0 var(--ink); }
 .vision-panel .f-mono { font-size: 10px; margin-bottom: 6px; }
-.vision-panel label { display: flex; align-items: center; gap: 10px; min-height: 40px; font-family: 'Special Elite', monospace; font-size: 15px; cursor: pointer; }
+.vision-panel label { display: flex; align-items: center; gap: 10px; min-height: 40px; font-family: 'Space Mono', monospace; font-size: 15px; cursor: pointer; }
 .vision-panel small { font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #6b6455; }
 .vision-panel input { width: 18px; height: 18px; accent-color: var(--blue); margin: 0; }
 .vision-panel label > span { display: flex; flex-direction: column; line-height: 1.15; }
@@ -552,7 +552,7 @@ html[data-vision="tritan"] { --rust: #8E3B8A; --salmon: #FFB3D1; }
 .map-tag { position: absolute; right: 12px; top: 12px; background: var(--paper); color: var(--ink); padding: 8px 10px; font-size: 10px; letter-spacing: .18em; }
 .map:hover .map-tag { background: var(--orange); }
 .map-cta { align-self: flex-start; }
-.vision-panel .vision-note { max-width: 230px; margin: -2px 0 6px; font-family: 'Special Elite', monospace; font-size: 12px; line-height: 1.35; color: #4a443a; }
+.vision-panel .vision-note { max-width: 230px; margin: -2px 0 6px; font-family: 'Space Mono', monospace; font-size: 12px; line-height: 1.35; color: #4a443a; }
 .board .clock { display: flex; flex-direction: column; align-items: flex-end; gap: .4cqw; font-size: 4.2cqw; }
 .board .clock .clock-l { font-size: max(8px, 1.3cqw); font-weight: 400; color: var(--paper); letter-spacing: .2em; }
 
