@@ -24,7 +24,7 @@ python3 -m http.server 8000
 
 ## Marca
 
-- **Imagotipo** (`assets/marca/imagotipo/`): versión `claro` (bloque crema) para fondos oscuros, `oscuro` para fondos claros. El menú, la portada y el pie usan la clara porque están sobre fondo oscuro.
+- **Imagotipo** (`assets/marca/imagotipo/`): versión `claro` (bloque crema) para fondos oscuros, `oscuro` para fondos claros. La portada y el pie usan la clara porque están sobre fondo oscuro. En el menú va solo el isotipo claro (`isotipo/isotipo-claro-64.webp` y `-128.webp`).
 - **Piezas** (`assets/marca/piezas/`): isotipo y las letras D, E, S, I, N, F, O, cada una en `nombre.webp`, `nombre@2x.webp` y `nombre@3x.webp`. `composicion.json` da la posición de cada pieza sobre un lienzo de 1200 × 312,5 (las medidas son las de la versión 1x). La portada, el pie y el loader arman el logo con estas piezas.
   - Los recortes actuales son **provisorios**. Para cambiarlos por las letras originales: reemplazá los archivos con el mismo nombre. Si cambian de tamaño o de lugar, actualizá `composicion.json`. Si solo hay una resolución, dejá `escalas: [1]` en el objeto `MARCA` al principio del bloque de marca de `desinfo.js`. No hace falta tocar nada más.
   - Las versiones @2x y @3x actuales se exportaron de los originales de `recursos-marca/` (rama `logos-nuevos`) con el mismo corte que el kit.

@@ -629,7 +629,7 @@ html[data-vision="tritan"] { --rust: #8E3B8A; --salmon: #FFB3D1; }
 
 
 /* ============ MARCA: imagotipo, piezas, loader y cursor ============ */
-.logo { display: block; flex: none; width: clamp(120px, 11vw, 160px); line-height: 0; }
+.logo { display: block; flex: none; width: 40px; line-height: 0; }
 .logo img { width: 100%; height: auto; }
 
 /* Imagotipo armado con piezas sueltas (isotipo + 7 letras). El JS lee composicion.json
